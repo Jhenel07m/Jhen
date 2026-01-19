@@ -1,0 +1,253 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LJ's Bakery Delights</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header>
+        <h1>LJ's Bakery Delights</h1>
+        <nav>
+            <ul>
+                <li><a href="#cakes">Cakes</a></li>
+                <li><a href="#pastries">Pastries</a></li>
+                <li><a href="#cookies">Cookies</a></li>
+                <li><a href="#hotbeverages">Hot Beverages</a></li>
+                <li><a href="#coldbeverages">Cold Beverages</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="cakes">
+            <h2>Cakes</h2>
+            <div class="menu-item">
+                <img src="{% static 'images/Chocolate Fudge Cake.png' %}" alt="Chocolate Fudge Cake">
+                <div>
+                    <h3>Chocolate Fudge Cake</h3>
+                    <p>Rich, moist chocolate cake with fudge frosting.</p>
+                </div>
+                <span class="price">₱300</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Vanilla Bean Cheesecake.png' %}" alt="Vanilla Bean Cheesecake">
+                <div>
+                    <h3>Vanilla Bean Cheesecake</h3>
+                    <p>Creamy cheesecake on a graham cracker crust.</p>
+                </div>
+                <span class="price">₱300</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Blueberry Cheesecake.jpg' %}" alt="Blueberry Cheesecake">
+                <div>
+                    <h3>Blueberry Cheesecake</h3>
+                    <p>This blueberry cheesecake is light and creamy with a golden buttery crust. The topping is made with frozen blueberries .</p>
+                </div>
+                <span class="price">₱300</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Black Forest.jpg' %}" alt="Black Forest">
+                <div>
+                    <h3>Black Forest</h3>
+                    <p>The most German of all cakes: Black Forest Cake! With layers of chocolate sponge with cherries and cream.</p>
+                </div>
+                <span class="price">₱300</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Chocolate Mousse.jpg' %}" alt="Chocolate Mousse">
+                <div>
+                    <h3>Chocolate Mousse</h3>
+                    <p>Combines moist chocolate cake layers with a rich chocolate mousse filling and a warm chocolate frosting poured on top.</p>
+                </div>
+                <span class="price">₱300</span>
+            </div>
+        </section>
+
+        <section id="pastries">
+            <h2>Pastries</h2>
+            <div class="menu-item">
+                <img src="{% static 'images/Croissant.png' %}" alt="Croissant">
+                <div>
+                    <h3>Croissant</h3>
+                    <p>Buttery, flaky pastry.</p>
+                </div>
+                <span class="price">₱200</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Eclair.png' %}" alt="Éclair">
+                <div>
+                    <h3>Éclair</h3>
+                    <p>Choux pastry filled with cream and topped with chocolate.</p>
+                </div>
+                <span class="price">₱200</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Classic French Toast.jpg' %}" alt="Classic French Toast">
+                <div>
+                    <h3>Classic French Toast</h3>
+                    <p>Made by soaking bread in mixture of beaten eggs, milk and sometimes sugar or cinnamon.</p>
+                </div>
+                <span class="price">₱200</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Pain Au Chocolat.jpg' %}" alt="Pain Au Chocolat">
+                <div>
+                    <h3>Pain Au Chocolat</h3>
+                    <p>Chocolate Croissant.</p>
+                </div>
+                <span class="price">₱200</span>
+            </div>
+        </section>
+
+        <section id="cookies">
+            <h2>Cookies</h2>
+            <div class="menu-item">
+                <img src="{% static 'images/Chocolate Chip.png' %}" alt="Chocolate Chip">
+                <div>
+                    <h3>Chocolate Chip</h3>
+                    <p>Classic chewy cookies with chocolate chips.</p>
+                </div>
+                <span class="price">₱150</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Oatmeal Raisin.png' %}" alt="Oatmeal Raisin">
+                <div>
+                    <h3>Oatmeal Raisin</h3>
+                    <p>Soft and spiced with raisins.</p>
+                </div>
+                <span class="price">₱150</span>
+            </div>
+        </section>
+
+        <section id="hotbeverages">
+            <h2>Hot Beverages</h2>
+            <div class="menu-item">
+                <img src="{% static 'images/Coffee.png' %}" alt="Coffee">
+                <div>
+                    <h3>Coffee</h3>
+                    <p>Freshly brewed.</p>
+                </div>
+                <span class="price">₱120</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Hot Chocolate.png' %}" alt="Hot Chocolate">
+                <div>
+                    <h3>Hot Chocolate</h3>
+                    <p>Rich and creamy.</p>
+                </div>
+                <span class="price">₱120</span>
+            </div>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Americano.jpg' %}" alt="Americano">
+                <div>
+                    <h3>Americano</h3>
+                    <p>2 shoots of espresso, water.</p>
+                </div>
+                <span class="price">₱99</span>
+            </div>
+        </section>
+        <section id="coldbeverages">
+            <h2>Cold Beverages</h2>
+            <div class="menu-item">
+                <img src="{% static 'images/Salted Caramel.jpg' %}" alt="Salted Caramel">
+                <div>
+                    <h3>Salted Caramel</h3>
+                    <p>Salty Sweet.</p>
+                </div>
+                <span class="price">₱120</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Spanish Latte.jpg' %}" alt="Spanish Latte">
+                <div>
+                    <h3>Spanish Latte</h3>
+                    <p>Top 1 Best Seller.</p>
+                </div>
+                <span class="price">₱120</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Java Chip.jpg' %}" alt="Java Chip">
+                <div>
+                    <h3>Java Chip</h3>
+                    <p>Best Seller.</p>
+                </div>
+                <span class="price">₱120</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Dark Chocolate.jpg' %}" alt="Dark Chocolate">
+                <div>
+                    <h3>Dark Chocolate</h3>
+                    <p>Rich and Creamy Dark Chocolate.</p>
+                </div>
+                <span class="price">₱120</span>
+            </div>
+            <div class="menu-item">
+                <img src="{% static 'images/Matcha.jpg' %}" alt="Matcha">
+                <div>
+                    <h3>Matcha</h3>
+                    <p>Pure Matcha with Milk.</p>
+                </div>
+                <span class="price">₱120</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 LJ's Bakery Delights. All rights reserved.</p>
+    </footer>
+
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2>Welcome to LJ's Bakery Delights</h2>
+            </div>
+            <div class="modal-body">
+                <div class="tab-buttons">
+                    <button class="tab-button active" onclick="showTab('login')">Login</button>
+                    <button class="tab-button" onclick="showTab('signup')">Sign Up</button>
+                </div>
+                <div id="login" class="tab active">
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="login-email">Email</label>
+                            <input type="email" id="login-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+                        <button type="submit" class="btn">Login</button>
+                    </form>
+                </div>
+                <div id="signup" class="tab">
+                    <form id="signup-form">
+                        <div class="form-group">
+                            <label for="signup-name">Full Name</label>
+                            <input type="text" id="signup-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-email">Email</label>
+                            <input type="email" id="signup-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-password">Password</label>
+                            <input type="password" id="signup-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-confirm-password">Confirm Password</label>
+                            <input type="password" id="signup-confirm-password" required>
+                        </div>
+                        <button type="submit" class="btn">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
